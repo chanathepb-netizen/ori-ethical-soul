@@ -1,6 +1,6 @@
 {
   "name": "ori-ethical-soul",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Battle-tested Ethical AI Soul framework (SOUL.md + AGENTS.md + soul-lint.mjs) enforcing anti-hallucination, fail-closed safety, zero-secret hygiene, and human consent.",
   "type": "module",
   "private": false,
