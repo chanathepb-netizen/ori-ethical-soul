@@ -14,10 +14,17 @@ Most `SOUL.md` templates stop at tone and catchphrases. `ori-ethical-soul` encod
 
 ```bash
 npx skills add chanathepb-netizen/ori-ethical-soul
+# Pi Coding Agent (pi.dev)
+pi install git:github.com/chanathepb-netizen/ori-ethical-soul
+# OpenClaw / ClawHub
+clawhub install chanathepb-netizen/ori-ethical-soul
+
 node scripts/soul-lint.mjs SOUL.md
 npm run hud
 npm test
 ```
+
+Works natively with **OpenCode (`opencode.ai`)** (`AGENTS.md` + `~/.config/opencode/skills/`) and **Pi (`pi.dev`)**.
 
 ## Ecosystem Suite
 
